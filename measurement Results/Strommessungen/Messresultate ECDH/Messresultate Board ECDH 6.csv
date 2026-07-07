@@ -1,0 +1,100 @@
+algorithm,stage,run,time_us,stack_before,stack_after,stack_used_bytes,stack_ok,test_successful
+ECDH,keypair generation,1,85,50824,50824,0,True,True
+ECDH,key exchange (send+receive),1,16,50824,50824,0,True,True
+ECDH,shared secret computation,1,87,50824,50824,0,True,True
+ECDH,keypair generation,2,65,50824,50824,0,True,True
+ECDH,key exchange (send+receive),2,17,50824,50824,0,True,True
+ECDH,shared secret computation,2,68,50824,50824,0,True,True
+ECDH,keypair generation,3,99,50824,50824,0,True,True
+ECDH,key exchange (send+receive),3,16,50824,50824,0,True,True
+ECDH,shared secret computation,3,103,50824,50824,0,True,True
+ECDH,keypair generation,4,86,50824,50824,0,True,True
+ECDH,key exchange (send+receive),4,16,50824,50824,0,True,True
+ECDH,shared secret computation,4,89,50824,50824,0,True,True
+ECDH,keypair generation,5,100,50824,50824,0,True,True
+ECDH,key exchange (send+receive),5,16,50824,50824,0,True,True
+ECDH,shared secret computation,5,103,50824,50824,0,True,True
+ECDH,keypair generation,6,100,50824,50824,0,True,True
+ECDH,key exchange (send+receive),6,16,50824,50824,0,True,True
+ECDH,shared secret computation,6,104,50824,50824,0,True,True
+ECDH,keypair generation,7,71,50824,50824,0,True,True
+ECDH,key exchange (send+receive),7,16,50824,50824,0,True,True
+ECDH,shared secret computation,7,74,50824,50824,0,True,True
+ECDH,keypair generation,8,95,50824,50824,0,True,True
+ECDH,key exchange (send+receive),8,16,50824,50824,0,True,True
+ECDH,shared secret computation,8,98,50824,50824,0,True,True
+ECDH,keypair generation,9,75,50824,50824,0,True,True
+ECDH,key exchange (send+receive),9,16,50824,50824,0,True,True
+ECDH,shared secret computation,9,78,50824,50824,0,True,True
+ECDH,keypair generation,10,95,50824,50824,0,True,True
+ECDH,key exchange (send+receive),10,16,50824,50824,0,True,True
+ECDH,shared secret computation,10,98,50824,50824,0,True,True
+ECDH,keypair generation,11,95,50824,50824,0,True,True
+ECDH,key exchange (send+receive),11,16,50824,50824,0,True,True
+ECDH,shared secret computation,11,99,50824,50824,0,True,True
+ECDH,keypair generation,12,81,50824,50824,0,True,True
+ECDH,key exchange (send+receive),12,16,50824,50824,0,True,True
+ECDH,shared secret computation,12,84,50824,50824,0,True,True
+ECDH,keypair generation,13,95,50824,50824,0,True,True
+ECDH,key exchange (send+receive),13,16,50824,50824,0,True,True
+ECDH,shared secret computation,13,98,50824,50824,0,True,True
+ECDH,keypair generation,14,105,50824,50824,0,True,True
+ECDH,key exchange (send+receive),14,16,50824,50824,0,True,True
+ECDH,shared secret computation,14,108,50824,50824,0,True,True
+ECDH,keypair generation,15,95,50824,50824,0,True,True
+ECDH,key exchange (send+receive),15,16,50824,50824,0,True,True
+ECDH,shared secret computation,15,99,50824,50824,0,True,True
+ECDH,keypair generation,16,109,50824,50824,0,True,True
+ECDH,key exchange (send+receive),16,16,50824,50824,0,True,True
+ECDH,shared secret computation,16,113,50824,50824,0,True,True
+ECDH,keypair generation,17,85,50824,50824,0,True,True
+ECDH,key exchange (send+receive),17,16,50824,50824,0,True,True
+ECDH,shared secret computation,17,88,50824,50824,0,True,True
+ECDH,keypair generation,18,99,50824,50824,0,True,True
+ECDH,key exchange (send+receive),18,16,50824,50824,0,True,True
+ECDH,shared secret computation,18,103,50824,50824,0,True,True
+ECDH,keypair generation,19,105,50824,50824,0,True,True
+ECDH,key exchange (send+receive),19,16,50824,50824,0,True,True
+ECDH,shared secret computation,19,108,50824,50824,0,True,True
+ECDH,keypair generation,20,89,50824,50824,0,True,True
+ECDH,key exchange (send+receive),20,16,50824,50824,0,True,True
+ECDH,shared secret computation,20,93,50824,50824,0,True,True
+ECDH,keypair generation,21,90,50824,50824,0,True,True
+ECDH,key exchange (send+receive),21,16,50824,50824,0,True,True
+ECDH,shared secret computation,21,95,50824,50824,0,True,True
+ECDH,keypair generation,22,85,50824,50824,0,True,True
+ECDH,key exchange (send+receive),22,16,50824,50824,0,True,True
+ECDH,shared secret computation,22,89,50824,50824,0,True,True
+ECDH,keypair generation,23,85,50824,50824,0,True,True
+ECDH,key exchange (send+receive),23,16,50824,50824,0,True,True
+ECDH,shared secret computation,23,89,50824,50824,0,True,True
+ECDH,keypair generation,24,89,50824,50824,0,True,True
+ECDH,key exchange (send+receive),24,16,50824,50824,0,True,True
+ECDH,shared secret computation,24,93,50824,50824,0,True,True
+ECDH,keypair generation,25,74,50824,50824,0,True,True
+ECDH,key exchange (send+receive),25,16,50824,50824,0,True,True
+ECDH,shared secret computation,25,77,50824,50824,0,True,True
+ECDH,keypair generation,26,85,50824,50824,0,True,True
+ECDH,key exchange (send+receive),26,16,50824,50824,0,True,True
+ECDH,shared secret computation,26,88,50824,50824,0,True,True
+ECDH,keypair generation,27,85,50824,50824,0,True,True
+ECDH,key exchange (send+receive),27,16,50824,50824,0,True,True
+ECDH,shared secret computation,27,88,50824,50824,0,True,True
+ECDH,keypair generation,28,99,50824,50824,0,True,True
+ECDH,key exchange (send+receive),28,16,50824,50824,0,True,True
+ECDH,shared secret computation,28,103,50824,50824,0,True,True
+ECDH,keypair generation,29,114,50824,50824,0,True,True
+ECDH,key exchange (send+receive),29,16,50824,50824,0,True,True
+ECDH,shared secret computation,29,118,50824,50824,0,True,True
+ECDH,keypair generation,30,90,50824,50824,0,True,True
+ECDH,key exchange (send+receive),30,16,50824,50824,0,True,True
+ECDH,shared secret computation,30,94,50824,50824,0,True,True
+ECDH,keypair generation,31,96,50824,50824,0,True,True
+ECDH,key exchange (send+receive),31,16,50824,50824,0,True,True
+ECDH,shared secret computation,31,98,50824,50824,0,True,True
+ECDH,keypair generation,32,65,50824,50824,0,True,True
+ECDH,key exchange (send+receive),32,16,50824,50824,0,True,True
+ECDH,shared secret computation,32,69,50824,50824,0,True,True
+ECDH,keypair generation,33,86,50824,50824,0,True,True
+ECDH,key exchange (send+receive),33,16,50824,50824,0,True,True
+ECDH,shared secret computation,33,89,50824,50824,0,True,True

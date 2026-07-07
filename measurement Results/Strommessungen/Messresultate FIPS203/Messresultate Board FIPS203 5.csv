@@ -1,0 +1,100 @@
+algorithm,stage,run,time_us,stack_before,stack_after,stack_used_bytes,stack_ok,test_successful
+FIPS203,keypair generation,1,6759,50824,50824,0,True,True
+FIPS203,key exchange (encapsulation/exchange handshake),1,2703402,50824,50824,0,True,True
+FIPS203,shared secret computation,1,9156,50824,50824,0,True,True
+FIPS203,keypair generation,2,6759,50824,50824,0,True,True
+FIPS203,key exchange (encapsulation/exchange handshake),2,2703404,50824,50824,0,True,True
+FIPS203,shared secret computation,2,9156,50824,50824,0,True,True
+FIPS203,keypair generation,3,6759,50824,50824,0,True,True
+FIPS203,key exchange (encapsulation/exchange handshake),3,2703403,50824,50824,0,True,True
+FIPS203,shared secret computation,3,9156,50824,50824,0,True,True
+FIPS203,keypair generation,4,6759,50824,50824,0,True,True
+FIPS203,key exchange (encapsulation/exchange handshake),4,2703403,50824,50824,0,True,True
+FIPS203,shared secret computation,4,9155,50824,50824,0,True,True
+FIPS203,keypair generation,5,6759,50824,50824,0,True,True
+FIPS203,key exchange (encapsulation/exchange handshake),5,2703404,50824,50824,0,True,True
+FIPS203,shared secret computation,5,9156,50824,50824,0,True,True
+FIPS203,keypair generation,6,6759,50824,50824,0,True,True
+FIPS203,key exchange (encapsulation/exchange handshake),6,2703402,50824,50824,0,True,True
+FIPS203,shared secret computation,6,9156,50824,50824,0,True,True
+FIPS203,keypair generation,7,6759,50824,50824,0,True,True
+FIPS203,key exchange (encapsulation/exchange handshake),7,2703402,50824,50824,0,True,True
+FIPS203,shared secret computation,7,9156,50824,50824,0,True,True
+FIPS203,keypair generation,8,6760,50824,50824,0,True,True
+FIPS203,key exchange (encapsulation/exchange handshake),8,2713501,50824,50824,0,True,True
+FIPS203,shared secret computation,8,9155,50824,50824,0,True,True
+FIPS203,keypair generation,9,6759,50824,50824,0,True,True
+FIPS203,key exchange (encapsulation/exchange handshake),9,2703403,50824,50824,0,True,True
+FIPS203,shared secret computation,9,9156,50824,50824,0,True,True
+FIPS203,keypair generation,10,6759,50824,50824,0,True,True
+FIPS203,key exchange (encapsulation/exchange handshake),10,2713519,50824,50824,0,True,True
+FIPS203,shared secret computation,10,9156,50824,50824,0,True,True
+FIPS203,keypair generation,11,6759,50824,50824,0,True,True
+FIPS203,key exchange (encapsulation/exchange handshake),11,2713504,50824,50824,0,True,True
+FIPS203,shared secret computation,11,9155,50824,50824,0,True,True
+FIPS203,keypair generation,12,6758,50824,50824,0,True,True
+FIPS203,key exchange (encapsulation/exchange handshake),12,2703403,50824,50824,0,True,True
+FIPS203,shared secret computation,12,9155,50824,50824,0,True,True
+FIPS203,keypair generation,13,6758,50824,50824,0,True,True
+FIPS203,key exchange (encapsulation/exchange handshake),13,2703404,50824,50824,0,True,True
+FIPS203,shared secret computation,13,9155,50824,50824,0,True,True
+FIPS203,keypair generation,14,6758,50824,50824,0,True,True
+FIPS203,key exchange (encapsulation/exchange handshake),14,2703402,50824,50824,0,True,True
+FIPS203,shared secret computation,14,9156,50824,50824,0,True,True
+FIPS203,keypair generation,15,6759,50824,50824,0,True,True
+FIPS203,key exchange (encapsulation/exchange handshake),15,2703403,50824,50824,0,True,True
+FIPS203,shared secret computation,15,9156,50824,50824,0,True,True
+FIPS203,keypair generation,16,6759,50824,50824,0,True,True
+FIPS203,key exchange (encapsulation/exchange handshake),16,2703404,50824,50824,0,True,True
+FIPS203,shared secret computation,16,9156,50824,50824,0,True,True
+FIPS203,keypair generation,17,6759,50824,50824,0,True,True
+FIPS203,key exchange (encapsulation/exchange handshake),17,2703402,50824,50824,0,True,True
+FIPS203,shared secret computation,17,9156,50824,50824,0,True,True
+FIPS203,keypair generation,18,6759,50824,50824,0,True,True
+FIPS203,key exchange (encapsulation/exchange handshake),18,2703404,50824,50824,0,True,True
+FIPS203,shared secret computation,18,9156,50824,50824,0,True,True
+FIPS203,keypair generation,19,6759,50824,50824,0,True,True
+FIPS203,key exchange (encapsulation/exchange handshake),19,2703403,50824,50824,0,True,True
+FIPS203,shared secret computation,19,9156,50824,50824,0,True,True
+FIPS203,keypair generation,20,6759,50824,50824,0,True,True
+FIPS203,key exchange (encapsulation/exchange handshake),20,2703403,50824,50824,0,True,True
+FIPS203,shared secret computation,20,9156,50824,50824,0,True,True
+FIPS203,keypair generation,21,6760,50824,50824,0,True,True
+FIPS203,key exchange (encapsulation/exchange handshake),21,2703402,50824,50824,0,True,True
+FIPS203,shared secret computation,21,9156,50824,50824,0,True,True
+FIPS203,keypair generation,22,6760,50824,50824,0,True,True
+FIPS203,key exchange (encapsulation/exchange handshake),22,2713502,50824,50824,0,True,True
+FIPS203,shared secret computation,22,9156,50824,50824,0,True,True
+FIPS203,keypair generation,23,6759,50824,50824,0,True,True
+FIPS203,key exchange (encapsulation/exchange handshake),23,2703403,50824,50824,0,True,True
+FIPS203,shared secret computation,23,9156,50824,50824,0,True,True
+FIPS203,keypair generation,24,6759,50824,50824,0,True,True
+FIPS203,key exchange (encapsulation/exchange handshake),24,2703403,50824,50824,0,True,True
+FIPS203,shared secret computation,24,9156,50824,50824,0,True,True
+FIPS203,keypair generation,25,6760,50824,50824,0,True,True
+FIPS203,key exchange (encapsulation/exchange handshake),25,2703401,50824,50824,0,True,True
+FIPS203,shared secret computation,25,9156,50824,50824,0,True,True
+FIPS203,keypair generation,26,6760,50824,50824,0,True,True
+FIPS203,key exchange (encapsulation/exchange handshake),26,2713502,50824,50824,0,True,True
+FIPS203,shared secret computation,26,9156,50824,50824,0,True,True
+FIPS203,keypair generation,27,6759,50824,50824,0,True,True
+FIPS203,key exchange (encapsulation/exchange handshake),27,2703403,50824,50824,0,True,True
+FIPS203,shared secret computation,27,9156,50824,50824,0,True,True
+FIPS203,keypair generation,28,6759,50824,50824,0,True,True
+FIPS203,key exchange (encapsulation/exchange handshake),28,2703403,50824,50824,0,True,True
+FIPS203,shared secret computation,28,9156,50824,50824,0,True,True
+FIPS203,keypair generation,29,6760,50824,50824,0,True,True
+FIPS203,key exchange (encapsulation/exchange handshake),29,2713503,50824,50824,0,True,True
+FIPS203,shared secret computation,29,9155,50824,50824,0,True,True
+FIPS203,keypair generation,30,6759,50824,50824,0,True,True
+FIPS203,key exchange (encapsulation/exchange handshake),30,2703403,50824,50824,0,True,True
+FIPS203,shared secret computation,30,9156,50824,50824,0,True,True
+FIPS203,keypair generation,31,6759,50824,50824,0,True,True
+FIPS203,key exchange (encapsulation/exchange handshake),31,2703402,50824,50824,0,True,True
+FIPS203,shared secret computation,31,9156,50824,50824,0,True,True
+FIPS203,keypair generation,32,6759,50824,50824,0,True,True
+FIPS203,key exchange (encapsulation/exchange handshake),32,2703404,50824,50824,0,True,True
+FIPS203,shared secret computation,32,9156,50824,50824,0,True,True
+FIPS203,keypair generation,33,6760,50824,50824,0,True,True
+FIPS203,key exchange (encapsulation/exchange handshake),33,2703404,50824,50824,0,True,True
+FIPS203,shared secret computation,33,9156,50824,50824,0,True,True
